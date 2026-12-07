@@ -1,0 +1,16 @@
+{
+  "_aviso": "Tarifas en USD por MILLÓN de tokens. Rellénalas tú con los precios de tu cuenta (página de precios de Gemini API / Vertex AI). Mientras un valor sea null, el coste de ese modelo sale 'n/d' (nunca 0). 'entrada_audio' es opcional: si no se rellena, el audio de entrada se cobra a la tarifa de 'entrada'. El razonamiento se cobra como 'salida'.",
+  "gemini-3.8-flash": {
+    "entrada": null,
+    "salida": null,
+    "entrada_audio": null
+  },
+  "gemini-3.8-flash-lite-tts": {
+    "entrada": null,
+    "salida": null
+  },
+  "deep-research-preview-04-2026": {
+    "entrada": null,
+    "salida": null
+  }
+}

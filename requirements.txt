@@ -1,0 +1,10 @@
+google-genai>=2.34
+langgraph>=1.2
+langgraph-checkpoint-sqlite>=3.1
+psycopg2-binary
+pgvector
+numpy
+python-dotenv
+pillow
+pytest
+streamlit>=1.50

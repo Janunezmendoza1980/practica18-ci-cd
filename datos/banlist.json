@@ -1,0 +1,40 @@
+{
+  "_aviso": "Datos FICTICIOS creados para la práctica 12. No reflejan listas oficiales.",
+  "star_wars_unlimited": {
+     "triple dark raid": {
+       "estado": "suspendida",
+       "desde": "2026-01-01",
+       "motivo": "opresiva"
+     }
+   },
+  "magic_the_gathering": {
+    "dragon de cristal": {
+      "estado": "prohibida",
+      "desde": "2026-03-01",
+      "motivo": "genera ventaja de cartas sin coste real"
+    },
+    "mago del alba": {
+      "estado": "limitada",
+      "desde": "2026-06-15",
+      "motivo": "máximo una copia por mazo"
+    },
+    "guardian menor": {
+      "estado": "permitida",
+      "desde": "2025-01-10"
+    }
+  },
+  "pokemon_tcg": {
+    "zorro de ceniza": {
+      "estado": "prohibida",
+      "desde": "2026-05-20",
+      "motivo": "bucle de turnos adicionales"
+    }
+  },
+  "disney_lorcana": {
+    "farol del bosque": {
+      "estado": "limitada",
+      "desde": "2026-08-01",
+      "motivo": "máximo dos copias por mazo"
+    }
+  }
+}
